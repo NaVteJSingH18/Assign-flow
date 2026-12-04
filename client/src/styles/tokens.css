@@ -1,0 +1,178 @@
+/* ==========================================================================
+   Design System Tokens
+   Modern SaaS palette (Indigo/Violet primary + Neutral Slate + Semantic)
+   Supports [data-theme="light"] and [data-theme="dark"] on <html>
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Primary (Indigo / Violet) */
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-primary-active: #4338ca;
+  --color-primary-soft: rgba(99, 102, 241, 0.1);
+  --color-primary-border: rgba(99, 102, 241, 0.25);
+  --color-primary-text: #4f46e5;
+  --color-violet: #7c3aed;
+
+  /* Surfaces & Backgrounds (Slate) */
+  --bg-app: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --bg-hover: #f1f5f9;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Borders */
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  /* Semantic Colors */
+  --color-success: #16a34a;
+  --color-success-soft: rgba(22, 163, 74, 0.1);
+  --color-success-border: rgba(22, 163, 74, 0.28);
+  --color-success-text: #15803d;
+
+  --color-warning: #d97706;
+  --color-warning-soft: rgba(217, 119, 6, 0.11);
+  --color-warning-border: rgba(217, 119, 6, 0.28);
+  --color-warning-text: #b45309;
+
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-soft: rgba(220, 38, 38, 0.1);
+  --color-danger-border: rgba(220, 38, 38, 0.28);
+  --color-danger-text: #b91c1c;
+
+  --color-info: #0284c7;
+  --color-info-soft: rgba(2, 132, 199, 0.1);
+  --color-info-border: rgba(2, 132, 199, 0.28);
+  --color-info-text: #0369a1;
+
+  /* Soft Layered Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 36px -6px rgba(15, 23, 42, 0.14), 0 6px 14px -4px rgba(15, 23, 42, 0.06);
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 3px rgba(99, 102, 241, 0.28);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Primary */
+  --color-primary: #818cf8;
+  --color-primary-hover: #6366f1;
+  --color-primary-active: #4f46e5;
+  --color-primary-soft: rgba(129, 140, 248, 0.15);
+  --color-primary-border: rgba(129, 140, 248, 0.32);
+  --color-primary-text: #a5b4fc;
+  --color-violet: #8b5cf6;
+
+  /* Surfaces & Backgrounds (Dark Slate) */
+  --bg-app: #0b1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1e293b;
+  --bg-elevated: #1e293b;
+  --bg-hover: rgba(148, 163, 184, 0.08);
+  --bg-overlay: rgba(2, 6, 23, 0.72);
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0f172a;
+
+  /* Borders */
+  --border-subtle: #1e293b;
+  --border-default: #334155;
+  --border-strong: #475569;
+
+  /* Semantic Colors */
+  --color-success: #22c55e;
+  --color-success-soft: rgba(34, 197, 94, 0.15);
+  --color-success-border: rgba(34, 197, 94, 0.32);
+  --color-success-text: #86efac;
+
+  --color-warning: #f59e0b;
+  --color-warning-soft: rgba(245, 158, 11, 0.15);
+  --color-warning-border: rgba(245, 158, 11, 0.32);
+  --color-warning-text: #fcd34d;
+
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-danger-soft: rgba(239, 68, 68, 0.15);
+  --color-danger-border: rgba(239, 68, 68, 0.32);
+  --color-danger-text: #fca5a5;
+
+  --color-info: #38bdf8;
+  --color-info-soft: rgba(56, 189, 248, 0.15);
+  --color-info-border: rgba(56, 189, 248, 0.32);
+  --color-info-text: #7dd3fc;
+
+  /* Layered Dark Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.4), 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 20px 44px -8px rgba(0, 0, 0, 0.6), 0 8px 18px -4px rgba(0, 0, 0, 0.4);
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 3px rgba(129, 140, 248, 0.35);
+}
+
+:root {
+  /* Spacing Scale (4 / 8 / 12 / 16 / 24 / 32) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii (8 / 12 / 16) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  /* Transitions (150-200ms) */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: 200ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 72px;
+  --topbar-height: 60px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
